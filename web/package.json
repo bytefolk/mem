@@ -60,8 +60,8 @@
     "prettier": "^3.3.3",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.6.3",
-    "vite": "^8.1.5",
-    "vitest": "^4.1.10"
+    "vite": "^8.3.5",
+    "vitest": "^4.1.12"
   },
   "msw": {
     "workerDirectory": [
